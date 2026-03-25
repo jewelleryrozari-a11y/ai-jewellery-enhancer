@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewellery Enhancer AI</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✨ Premium Jewellery AI Enhancer</h1>
+            <p>Upload your jewellery photos and let AI transform them into professional product shots instantaneously.</p>
+        </header>
+
+        <main>
+            <section class="upload-section">
+                <form id="uploadForm">
+                    <div class="file-upload">
+                        <label for="imageInput" class="upload-label">
+                            <span class="upload-icon">📷</span>
+                            <span class="upload-text">Click to browse or drag image here</span>
+                        </label>
+                        <input type="file" id="imageInput" name="image" accept="image/*" required>
+                    </div>
+
+                    <div class="image-preview" id="imagePreview" style="display: none;">
+                        <img id="previewImg" src="" alt="Preview">
+                        <button type="button" id="removeImgBtn" class="btn secondary">Remove Image</button>
+                    </div>
+
+                    <div class="prompt-box">
+                        <label for="promptInput">Custom Style/Prompt (Optional)</label>
+                        <textarea id="promptInput" name="prompt" placeholder="e.g. soft golden reflection, warm studio lighting, marble background" rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" id="submitBtn" class="btn primary fluid">Enhance Image 🚀</button>
+                </form>
+            </section>
+
+            <section class="loading-section" id="loadingSection" style="display: none;">
+                <div class="spinner"></div>
+                <p>Analyzing and Enhancing Your Jewellery... This might take a few moments depending on GPU availability.</p>
+            </section>
+
+            <section class="results-section" id="resultsSection" style="display: none;">
+                <h2>Enhanced Variations</h2>
+                <div class="results-grid" id="resultsGrid">
+                    <!-- Results will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
